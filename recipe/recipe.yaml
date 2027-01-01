@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "3.1.0"
+  version: "3.2.0"
   python_check_max: "3.15"
 
 package:
@@ -12,10 +12,10 @@ package:
 source:
   - target_directory: dist
     url: https://files.pythonhosted.org/packages/source/a/arabic-reshaper/arabic_reshaper-${{ version }}.tar.gz
-    sha256: 87f9a3634ca64f67a18d04593eadb3a148794233ba408fbb625649feedcdd0e0
+    sha256: 156312f8b6c20f41cf87a19dd3e67ff4b0fd1cb0b7f3e3190779fd10de23c44f
   - target_directory: src
     url: https://github.com/mpcabd/python-arabic-reshaper/archive/refs/tags/v${{ version }}.tar.gz
-    sha256: 8262ed8f26aeca7fc937ea1d9638fa4ab16ab6e8fa3a34d949f6f39560d5455f
+    sha256: f12c2b328112a4dfd661a8fd844de61efdfccc4ae57c556ceaea43f62c8600bc
 
 build:
   number: 0
